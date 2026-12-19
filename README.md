@@ -1,7 +1,8 @@
 # Hold to Speed Video
-[![GitHub release](https://img.shields.io/github/v/release/emp0ry/Hold-to-Speed-Video-Extension?label=Latest%20Version)](https://github.com/emp0ry/Hold-to-Speed-Video-Extension/releases/latest)
-[![GitHub downloads](https://img.shields.io/github/downloads/emp0ry/Hold-to-Speed-Video-Extension/total.svg)](https://github.com/emp0ry/Hold-to-Speed-Video-Extension/releases/latest)
-[![License](https://img.shields.io/github/license/emp0ry/Hold-to-Speed-Video-Extension)](LICENSE)
+[![GitHub release](https://shieldcn.dev/github/release/emp0ry/Hold-to-Speed-Video-Extension/stable.svg?size=xs&label=Latest%20Version&color=8b5cf6&split=true&labelColor=1f2937)](https://github.com/emp0ry/Hold-to-Speed-Video-Extension/releases/latest)
+[![GitHub downloads](https://shieldcn.dev/github/downloads/emp0ry/Hold-to-Speed-Video-Extension.svg?size=xs&label=Downloads&color=ff6d00&split=true&labelColor=1f2937)](https://github.com/emp0ry/Hold-to-Speed-Video-Extension/releases/latest)
+[![License](https://shieldcn.dev/github/license/emp0ry/Hold-to-Speed-Video-Extension.svg?size=xs&label=License&color=8b5cf6&split=true&labelColor=1f2937)](LICENSE)
+![Views](https://shieldcn.dev/views/repo/emp0ry/Hold-to-Speed-Video-Extension.svg?size=xs&label=Views&color=2563eb&split=true&labelColor=1f2937)
 
 Hold a single key to temporarily speed up any HTML5 video.
 
